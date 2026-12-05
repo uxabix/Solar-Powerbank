@@ -1,0 +1,66 @@
+# KiCad — временные и локальные файлы
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_mod-bak
+*.kicad_sym-bak
+*.sch-bak
+*-backups/
+*.kicad_prl
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+*.lck
+~*.lck
+\#auto_saved_files\#
+.history/
+
+# Экспорт схемы и автотрассировщика
+*.net
+*.dsn
+*.ses
+
+# Производственные файлы (Gerber, сверловка, позиционирование, BOM)
+gerbers/
+gerber/
+fabrication/
+*.gbr
+*.gbrjob
+*.gbx
+*.gm1
+*.gtl
+*.gbl
+*.gts
+*.gbs
+*.gto
+*.gbo
+*.gtp
+*.gbp
+*.gd1
+*.gg1
+*.drl
+*.xln
+*-pos.csv
+*-bom.csv
+*.csv
+*.xml
+
+# Архивы выгрузок
+*.zip
+
+# ОС
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+.DS_Store
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
