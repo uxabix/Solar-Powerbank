@@ -225,6 +225,197 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Battery_Cell"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BT"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Battery_Cell"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 1.524 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 1.524 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single-cell battery"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "battery cell"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Battery_Cell_0_1"
+				(rectangle
+					(start -2.286 1.778)
+					(end 2.286 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.524 1.016)
+					(end 1.524 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.778) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 3.048) (xy 1.778 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.556) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Battery_Cell_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -725,6 +916,526 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Potentiometer"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Potentiometer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor variable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Shunt"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Shunt"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Shunt resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res shunt resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*Shunt*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Shunt_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Shunt_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 2.54 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 -2.54 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1375,6 +2086,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:SS34"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SS34"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "40V 3A Schottky Diode, SMA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS34_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS34_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_4ms_Power-symbol:GND"
 			(power global)
 			(pin_names
@@ -1466,206 +2343,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PCM_SparkFun-Resistor:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "1k"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-				(at 0 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-				(at -1.27 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PROD_ID" "RES-07856"
-				(at 0 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(polyline
-					(pts
-						(xy -2.286 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 0) (xy -1.143 -1.016) (xy -1.524 0) (xy -1.905 1.016) (xy -2.286 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0) (xy 0.381 -1.016) (xy 0 0) (xy -0.381 1.016) (xy -0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0) (xy 1.905 -1.016) (xy 1.524 0) (xy 1.143 1.016) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2277,111 +2954,143 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "Vbat Settings (Low-Side = Rpot + 68k):\n\n1S LiFePO4: \n3.45V (Rpot 31.6k / 99.6k, storage ~95%)\n3.60V (26.3k / 94.3k, 100% std)\n3.65V (24.6k / 92.6k, max)\n\n1S Li-ion:  \n4.05V (Rpot 13.2k / 81.2k, gentle ~85%)\n4.20V (9.6k / 77.6k, std 18650)\n4.35V (6.4k / 74.4k, LiHV)"
+		(exclude_from_sim no)
+		(at 224.79 86.36 0)
+		(size 44.45 24.3946)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "fb2ce710-ca97-4983-bcb3-03c4551b622f")
+	)
 	(junction
-		(at 43.18 127)
+		(at 215.9 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0712a36c-a9d3-452c-b1d0-f87562a375e4")
+	)
+	(junction
+		(at 40.64 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a5e6335-1d65-487c-8032-a40eb8b7d5f6")
 	)
 	(junction
-		(at 55.88 127)
+		(at 53.34 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "211f24f3-35a6-4af8-bd94-9fe31df508e1")
 	)
 	(junction
-		(at 43.18 135.89)
+		(at 40.64 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2942ecaf-bc4e-4608-abcd-5a1d5d7db790")
 	)
 	(junction
-		(at 55.88 119.38)
+		(at 53.34 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f97d4c7-9495-42a6-8bc6-9e8e03295bcb")
 	)
 	(junction
-		(at 147.32 93.98)
+		(at 148.59 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "61a4519c-85c6-44a4-b5a8-86fc70682503")
+		(uuid "6a571d39-60e8-442d-a89e-eb69f491df1d")
 	)
 	(junction
-		(at 44.45 77.47)
+		(at 41.91 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e7695b0-35c4-48c0-a7ea-4867d52b9caf")
 	)
 	(junction
-		(at 129.54 77.47)
+		(at 130.81 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f3db293-a07b-477e-a3a7-612c31778b75")
 	)
 	(junction
-		(at 182.88 85.09)
+		(at 184.15 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "776bdf38-e3e3-4182-8fb3-5b09868daa72")
 	)
 	(junction
-		(at 153.67 77.47)
+		(at 154.94 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77721db3-9a36-4586-bec5-d1dfacf87f43")
 	)
 	(junction
-		(at 44.45 95.25)
+		(at 81.28 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82b2b7d0-819f-47e1-af18-625423943005")
+	)
+	(junction
+		(at 41.91 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87f57477-73bf-4934-99da-e4774297b2c5")
 	)
 	(junction
-		(at 71.12 119.38)
+		(at 68.58 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8db08b15-1b38-46cf-8fca-79c29c3b9910")
 	)
 	(junction
-		(at 71.12 127)
+		(at 68.58 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94dc446b-f360-4bdb-a629-8b1f7565e3af")
 	)
 	(junction
-		(at 147.32 86.36)
+		(at 227.33 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ad284d6d-b03e-4b73-baff-e87a9c87ad54")
+		(uuid "a4a0c8be-fa79-46fd-aa2d-1aad7d971c4c")
 	)
 	(junction
-		(at 83.82 127)
+		(at 81.28 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b554fbcc-5155-482b-8f28-bfa1beb557e8")
 	)
 	(junction
-		(at 83.82 137.16)
+		(at 215.9 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b9160618-1549-42f6-984a-3e230f361684")
+		(uuid "ca68686d-9e0e-4b5c-84ae-1824f14358a0")
 	)
 	(junction
-		(at 204.47 92.71)
+		(at 148.59 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c06f8993-901c-4d45-9932-1621f7ec1915")
+		(uuid "d73dbc84-bc6d-4f3f-a507-76206881b0e8")
 	)
 	(junction
-		(at 204.47 85.09)
+		(at 215.9 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dd051a82-7cfb-492b-8b2e-bf0fdd06c90b")
+		(uuid "dd259e74-b80d-455f-8d9e-11ba3cc1eac8")
 	)
 	(wire
 		(pts
-			(xy 81.28 137.16) (xy 83.82 137.16)
+			(xy 78.74 81.28) (xy 81.28 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2391,7 +3100,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 77.47) (xy 44.45 77.47)
+			(xy 22.86 21.59) (xy 41.91 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2401,7 +3110,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 73.66) (xy 44.45 77.47)
+			(xy 41.91 17.78) (xy 41.91 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2411,7 +3120,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 135.89) (xy 45.72 135.89)
+			(xy 40.64 80.01) (xy 43.18 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2421,7 +3130,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 85.09) (xy 200.66 85.09)
+			(xy 201.93 71.12) (xy 204.47 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2431,7 +3140,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 95.25) (xy 44.45 95.25)
+			(xy 22.86 39.37) (xy 41.91 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2441,7 +3150,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 119.38) (xy 55.88 119.38)
+			(xy 45.72 63.5) (xy 53.34 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2451,7 +3160,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 95.25) (xy 62.23 95.25)
+			(xy 41.91 39.37) (xy 59.69 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2461,7 +3170,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 92.71) (xy 204.47 92.71)
+			(xy 184.15 78.74) (xy 215.9 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2471,7 +3180,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 96.52) (xy 44.45 95.25)
+			(xy 41.91 40.64) (xy 41.91 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2481,7 +3190,17 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 119.38) (xy 71.12 127)
+			(xy 227.33 38.1) (xy 227.33 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f474a8a-f6f0-43be-996f-8c0d8e540a15")
+	)
+	(wire
+		(pts
+			(xy 68.58 63.5) (xy 68.58 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2491,7 +3210,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 127) (xy 55.88 127)
+			(xy 50.8 71.12) (xy 53.34 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2501,7 +3220,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 86.36) (xy 147.32 86.36)
+			(xy 137.16 72.39) (xy 148.59 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2511,7 +3230,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 127) (xy 83.82 127)
+			(xy 78.74 71.12) (xy 81.28 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2521,7 +3240,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 127) (xy 55.88 135.89)
+			(xy 53.34 71.12) (xy 53.34 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2531,7 +3250,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 77.47) (xy 153.67 82.55)
+			(xy 154.94 63.5) (xy 154.94 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2541,17 +3260,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 85.09) (xy 214.63 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c4e8238-bacc-4fc9-9b7a-f07731d0cc8b")
-	)
-	(wire
-		(pts
-			(xy 43.18 138.43) (xy 43.18 135.89)
+			(xy 40.64 82.55) (xy 40.64 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2561,7 +3270,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 77.47) (xy 153.67 77.47)
+			(xy 127 63.5) (xy 154.94 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2571,17 +3280,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 86.36) (xy 154.94 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "678a56cc-c468-435c-b2be-d3909f8d0778")
-	)
-	(wire
-		(pts
-			(xy 154.94 82.55) (xy 153.67 82.55)
+			(xy 156.21 68.58) (xy 154.94 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2591,7 +3290,27 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 77.47) (xy 154.94 77.47)
+			(xy 227.33 24.13) (xy 227.33 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74dee23f-6d39-4da1-88fe-05ec93fcbe7e")
+	)
+	(wire
+		(pts
+			(xy 212.09 71.12) (xy 215.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75247682-70b4-4c6e-8c5e-927c905a7a98")
+	)
+	(wire
+		(pts
+			(xy 154.94 63.5) (xy 156.21 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2601,7 +3320,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 135.89) (xy 55.88 135.89)
+			(xy 50.8 80.01) (xy 53.34 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2611,7 +3330,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 85.09) (xy 193.04 85.09)
+			(xy 184.15 71.12) (xy 194.31 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2621,7 +3340,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 119.38) (xy 38.1 119.38)
+			(xy 29.21 63.5) (xy 35.56 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2631,7 +3350,27 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 119.38) (xy 55.88 127)
+			(xy 215.9 86.36) (xy 212.09 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97fa7c83-698d-460f-9236-bde40e599ef3")
+	)
+	(wire
+		(pts
+			(xy 212.09 82.55) (xy 212.09 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0db3681-c788-490a-886f-c65dc6a54445")
+	)
+	(wire
+		(pts
+			(xy 53.34 63.5) (xy 53.34 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2641,7 +3380,17 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 149.86) (xy 83.82 144.78)
+			(xy 148.59 72.39) (xy 156.21 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5600403-1e4f-4f5e-ac14-9551c72081e7")
+	)
+	(wire
+		(pts
+			(xy 81.28 93.98) (xy 81.28 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2651,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 119.38) (xy 92.71 119.38)
+			(xy 86.36 63.5) (xy 90.17 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2661,7 +3410,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 135.89) (xy 43.18 127)
+			(xy 40.64 80.01) (xy 40.64 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2671,7 +3420,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 127) (xy 43.18 127)
+			(xy 43.18 71.12) (xy 40.64 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2681,7 +3430,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 127) (xy 71.12 137.16)
+			(xy 68.58 71.12) (xy 68.58 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2691,7 +3440,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 119.38) (xy 78.74 119.38)
+			(xy 53.34 63.5) (xy 76.2 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2701,7 +3450,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 149.86) (xy 99.06 149.86)
+			(xy 97.79 93.98) (xy 96.52 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2711,7 +3460,17 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 93.98) (xy 154.94 93.98)
+			(xy 234.95 71.12) (xy 227.33 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88a81c6-82e8-4455-9edb-64e27af1e376")
+	)
+	(wire
+		(pts
+			(xy 148.59 80.01) (xy 156.21 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2721,7 +3480,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 137.16) (xy 71.12 137.16)
+			(xy 71.12 81.28) (xy 68.58 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2731,7 +3490,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 149.86) (xy 83.82 149.86)
+			(xy 86.36 93.98) (xy 81.28 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2741,7 +3500,17 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 165.1) (xy 93.98 167.64)
+			(xy 215.9 71.12) (xy 227.33 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da0b5c80-ed43-442b-b75a-6837f5b47fb7")
+	)
+	(wire
+		(pts
+			(xy 91.44 109.22) (xy 91.44 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2751,7 +3520,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 127) (xy 71.12 127)
+			(xy 71.12 71.12) (xy 68.58 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2761,7 +3530,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 120.65) (xy 123.19 123.19)
+			(xy 91.44 22.86) (xy 91.44 25.4)
 		)
 		(stroke
 			(width 0)
@@ -2771,7 +3540,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 137.16) (xy 83.82 127)
+			(xy 81.28 81.28) (xy 81.28 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2781,7 +3550,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 85.09) (xy 182.88 85.09)
+			(xy 176.53 71.12) (xy 184.15 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2791,7 +3560,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 77.47) (xy 62.23 77.47)
+			(xy 41.91 21.59) (xy 59.69 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2801,7 +3570,7 @@
 	)
 	(global_label "V_SOLAR"
 		(shape input)
-		(at 92.71 119.38 0)
+		(at 90.17 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2811,7 +3580,7 @@
 		)
 		(uuid "04886230-7a7b-4115-b3b5-d1c20dee4ae8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.6781 119.38 0)
+			(at 101.1381 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2825,7 +3594,7 @@
 	)
 	(global_label "IN_PLUS"
 		(shape input)
-		(at 44.45 73.66 0)
+		(at 41.91 17.78 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2835,7 +3604,7 @@
 		)
 		(uuid "055fa060-7448-4872-9576-fac0328877ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.1762 73.66 0)
+			(at 52.6362 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2849,7 +3618,7 @@
 	)
 	(global_label "IN_PLUS"
 		(shape input)
-		(at 31.75 119.38 180)
+		(at 29.21 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2859,7 +3628,7 @@
 		)
 		(uuid "4b800157-3666-49a7-8935-9ca705b788a4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 21.0238 119.38 0)
+			(at 18.4838 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2873,7 +3642,7 @@
 	)
 	(global_label "V_SOLAR"
 		(shape input)
-		(at 125.73 77.47 180)
+		(at 127 63.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2883,7 +3652,7 @@
 		)
 		(uuid "697da05e-dff3-4149-9056-eb50d9c489d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.7619 77.47 0)
+			(at 116.0319 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2897,7 +3666,7 @@
 	)
 	(global_label "SOLAR_CONTROL"
 		(shape input)
-		(at 93.98 167.64 0)
+		(at 91.44 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2907,7 +3676,55 @@
 		)
 		(uuid "a14cd5f5-0347-4d59-8afa-0f5b09f8c4fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.3867 167.64 0)
+			(at 109.8467 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+BAT"
+		(shape input)
+		(at 227.33 24.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a8d3c77d-1b66-494f-a28c-b85c82d4268f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 219.4462 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+BAT"
+		(shape input)
+		(at 234.95 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d2604287-49d3-4f21-82f4-f33cd97d93ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.8338 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2921,7 +3738,7 @@
 	)
 	(global_label "V_SOLAR"
 		(shape input)
-		(at 123.19 120.65 0)
+		(at 91.44 22.86 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2931,7 +3748,7 @@
 		)
 		(uuid "d82a2363-87c8-4687-bf4e-2f91702ece15")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.1581 120.65 0)
+			(at 102.4081 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2944,8 +3761,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 147.32 97.79 90)
+		(lib_id "Device:R")
+		(at 148.59 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2956,7 +3773,7 @@
 		(fields_autoplaced yes)
 		(uuid "012681a2-0d1b-4a37-a1ac-0051b65c2c87")
 		(property "Reference" "R2"
-			(at 149.86 96.5199 90)
+			(at 151.13 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2967,7 +3784,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 149.86 99.0599 90)
+			(at 151.13 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2978,7 +3795,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 151.892 97.79 0)
+			(at 150.368 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2989,7 +3806,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 156.21 99.06 0)
+			(at 148.59 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3000,7 +3817,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 158.75 97.79 0)
+			(at 148.59 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3011,7 +3828,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 154.178 97.79 0)
+			(at 148.59 76.962 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3038,7 +3855,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 214.63 92.71 0)
+		(at 227.33 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3049,7 +3866,7 @@
 		(fields_autoplaced yes)
 		(uuid "01eb4e4f-1921-4e74-896d-ff8d95c004db")
 		(property "Reference" "#PWR04"
-			(at 214.63 99.06 0)
+			(at 227.33 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3060,7 +3877,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 214.63 97.79 0)
+			(at 227.33 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3070,7 +3887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 92.71 0)
+			(at 227.33 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3081,7 +3898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 92.71 0)
+			(at 227.33 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3092,7 +3909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 214.63 92.71 0)
+			(at 227.33 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3116,7 +3933,7 @@
 	)
 	(symbol
 		(lib_id "Custom_Symbols:MP1495")
-		(at 165.1 86.36 0)
+		(at 166.37 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3127,7 +3944,7 @@
 		(fields_autoplaced yes)
 		(uuid "02e56d5a-b5a9-4c91-bffd-4bbeb562a550")
 		(property "Reference" "U1"
-			(at 165.1 73.66 0)
+			(at 166.37 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3137,7 +3954,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 165.1 86.36 0)
+			(at 166.37 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3147,7 +3964,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
-			(at 165.1 86.36 0)
+			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3158,7 +3975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 86.36 0)
+			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3169,7 +3986,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 86.36 0)
+			(at 166.37 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,7 +4031,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 44.45 96.52 0)
+		(at 41.91 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3225,7 +4042,7 @@
 		(fields_autoplaced yes)
 		(uuid "031b7a28-151c-440b-8ef5-71ac14f3adfe")
 		(property "Reference" "#PWR07"
-			(at 44.45 102.87 0)
+			(at 41.91 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3236,7 +4053,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.45 101.6 0)
+			(at 41.91 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3246,7 +4063,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 96.52 0)
+			(at 41.91 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3257,7 +4074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 96.52 0)
+			(at 41.91 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3268,7 +4085,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 96.52 0)
+			(at 41.91 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3292,7 +4109,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS14")
-		(at 44.45 81.28 270)
+		(at 41.91 25.4 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3303,7 +4120,7 @@
 		(fields_autoplaced yes)
 		(uuid "03abe5d9-f871-4cfa-b457-23b621e3a512")
 		(property "Reference" "D2"
-			(at 46.99 79.6924 90)
+			(at 44.45 23.8124 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3314,7 +4131,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 46.99 82.2324 90)
+			(at 44.45 26.3524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3325,7 +4142,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 40.005 81.28 0)
+			(at 37.465 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,7 +4153,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 44.45 81.28 0)
+			(at 41.91 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3347,7 +4164,7 @@
 			)
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
-			(at 44.45 81.28 0)
+			(at 41.91 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3374,7 +4191,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 129.54 85.09 0)
+		(at 130.81 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3385,7 +4202,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b7e4e5e-442d-4bd8-a98a-6396104f39a2")
 		(property "Reference" "#PWR05"
-			(at 129.54 91.44 0)
+			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3396,7 +4213,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 90.17 0)
+			(at 130.81 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3406,7 +4223,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 85.09 0)
+			(at 130.81 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3417,7 +4234,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 85.09 0)
+			(at 130.81 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3428,7 +4245,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 129.54 85.09 0)
+			(at 130.81 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3452,7 +4269,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 135.89 90.17 0)
+		(at 137.16 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3463,7 +4280,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c8adb65-961b-473e-bc85-863df21925f1")
 		(property "Reference" "C1"
-			(at 139.7 88.8999 0)
+			(at 140.97 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3474,7 +4291,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 139.7 91.4399 0)
+			(at 140.97 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3485,7 +4302,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 136.8552 93.98 0)
+			(at 138.1252 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3496,7 +4313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 90.17 0)
+			(at 137.16 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +4324,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 135.89 90.17 0)
+			(at 137.16 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3534,7 +4351,7 @@
 	)
 	(symbol
 		(lib_id "Simulation_SPICE:NPN")
-		(at 93.98 152.4 90)
+		(at 91.44 96.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3545,7 +4362,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e0be9ac-8222-4470-8c1d-c6b8a224f664")
 		(property "Reference" "Q2"
-			(at 93.98 143.51 90)
+			(at 91.44 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3555,7 +4372,7 @@
 			)
 		)
 		(property "Value" "NPN"
-			(at 93.98 146.05 90)
+			(at 91.44 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3565,7 +4382,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 93.98 88.9 0)
+			(at 91.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3576,7 +4393,7 @@
 			)
 		)
 		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
-			(at 93.98 88.9 0)
+			(at 91.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3587,7 +4404,7 @@
 			)
 		)
 		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
-			(at 93.98 152.4 0)
+			(at 91.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3598,7 +4415,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 93.98 152.4 0)
+			(at 91.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3609,7 +4426,7 @@
 			)
 		)
 		(property "Sim.Type" "GUMMELPOON"
-			(at 93.98 152.4 0)
+			(at 91.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3620,7 +4437,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 93.98 152.4 0)
+			(at 91.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3649,8 +4466,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 43.18 142.24 90)
+		(lib_id "Device:R")
+		(at 40.64 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3661,7 +4478,7 @@
 		(fields_autoplaced yes)
 		(uuid "18a5c6a0-f2a8-4580-9dbb-fbedec4112f8")
 		(property "Reference" "R11"
-			(at 45.72 140.9699 90)
+			(at 43.18 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3672,7 +4489,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 45.72 143.5099 90)
+			(at 43.18 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3683,7 +4500,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 47.752 142.24 0)
+			(at 42.418 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3694,7 +4511,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 52.07 143.51 0)
+			(at 40.64 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3705,7 +4522,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 54.61 142.24 0)
+			(at 40.64 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3716,7 +4533,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 50.038 142.24 0)
+			(at 40.64 79.502 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3742,8 +4559,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 147.32 90.17 90)
+		(lib_id "Device:R")
+		(at 148.59 76.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3754,7 +4571,7 @@
 		(fields_autoplaced yes)
 		(uuid "25b5d4d9-7870-46bf-9d77-b9a4098da658")
 		(property "Reference" "R1"
-			(at 149.86 88.8999 90)
+			(at 151.13 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3765,7 +4582,7 @@
 			)
 		)
 		(property "Value" "90.9k"
-			(at 149.86 91.4399 90)
+			(at 151.13 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3776,7 +4593,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 151.892 90.17 0)
+			(at 150.368 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3787,7 +4604,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 156.21 91.44 0)
+			(at 148.59 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3798,7 +4615,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 158.75 90.17 0)
+			(at 148.59 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3809,7 +4626,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 154.178 90.17 0)
+			(at 148.59 69.342 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3835,8 +4652,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Solar_Cells")
-		(at 44.45 90.17 0)
+		(lib_id "Diode:SS34")
+		(at 208.28 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3845,31 +4662,110 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "65c04c52-d43c-4f33-aeee-3b9775a63fc5")
-		(property "Reference" "SC2"
-			(at 48.26 88.2649 0)
+		(uuid "481bc63e-f3ec-4ff0-80a0-4ebe5c2a2f1a")
+		(property "Reference" "D6"
+			(at 208.5975 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Solar_Cells"
-			(at 48.26 90.8049 0)
+		(property "Value" "SS34"
+			(at 208.5975 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 208.28 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
+			(at 208.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 3A Schottky Diode, SMA"
+			(at 208.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba074bfb-18e4-44c9-96ec-23cc14be87f7")
+		)
+		(pin "2"
+			(uuid "59ccf13c-ee04-46d7-9110-93c874f2d13e")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_4ms_Power-symbol:GND")
+		(at 215.9 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4df04d4a-371b-4d6d-93ac-b38428802877")
+		(property "Reference" "#PWR03"
+			(at 215.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 88.646 90)
+			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3880,7 +4776,174 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 88.646 90)
+			(at 215.9 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fae5ccd5-ba1f-4263-8fd7-bd30340b532b")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Shunt")
+		(at 227.33 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "540766ed-2639-48b7-aa40-96cf4e7be9dd")
+		(property "Reference" "R12"
+			(at 224.79 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0.1R"
+			(at 224.79 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Converter_DCDC:Converter_DCDC_Silvertel_Ag99xxLP_THT"
+			(at 225.552 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Shunt resistor"
+			(at 227.33 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4ed6ac7f-2280-4039-8fc5-0cfb73f641c4")
+		)
+		(pin "4"
+			(uuid "1f48de8a-6dc3-4012-97b6-9d31bd1f957a")
+		)
+		(pin "2"
+			(uuid "0c32f39e-cbc8-41dd-9e45-7e350d597c6d")
+		)
+		(pin "1"
+			(uuid "c77d3863-6aa6-43cf-92e9-c551ddcc5ded")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Solar_Cells")
+		(at 41.91 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "65c04c52-d43c-4f33-aeee-3b9775a63fc5")
+		(property "Reference" "SC2"
+			(at 45.72 32.3849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Solar_Cells"
+			(at 45.72 34.9249 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 32.766 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 32.766 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3891,7 +4954,7 @@
 			)
 		)
 		(property "Description" "Multiple solar cells"
-			(at 44.45 90.17 0)
+			(at 41.91 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3917,8 +4980,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 93.98 161.29 90)
+		(lib_id "Device:R")
+		(at 91.44 105.41 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3929,7 +4992,7 @@
 		(fields_autoplaced yes)
 		(uuid "67b81696-dc0b-46e4-b6ad-5f478c99320b")
 		(property "Reference" "R9"
-			(at 96.52 160.0199 90)
+			(at 93.98 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3940,7 +5003,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 96.52 162.5599 90)
+			(at 93.98 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3951,7 +5014,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 98.552 161.29 0)
+			(at 93.218 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +5025,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 102.87 162.56 0)
+			(at 91.44 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3973,7 +5036,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 105.41 161.29 0)
+			(at 91.44 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3984,7 +5047,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 100.838 161.29 0)
+			(at 91.44 98.552 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4011,7 +5074,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 147.32 101.6 0)
+		(at 148.59 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4022,7 +5085,7 @@
 		(fields_autoplaced yes)
 		(uuid "6cbe1a7f-47e1-4291-8d52-691a4bdf37aa")
 		(property "Reference" "#PWR02"
-			(at 147.32 107.95 0)
+			(at 148.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4033,7 +5096,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 106.68 0)
+			(at 148.59 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4043,7 +5106,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 101.6 0)
+			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +5117,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 101.6 0)
+			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4065,7 +5128,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 101.6 0)
+			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4089,7 +5152,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 43.18 146.05 0)
+		(at 40.64 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4100,7 +5163,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e7cc85e-428b-469e-85c4-ba62d57de77b")
 		(property "Reference" "#PWR09"
-			(at 43.18 152.4 0)
+			(at 40.64 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +5174,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 151.13 0)
+			(at 40.64 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4121,7 +5184,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 146.05 0)
+			(at 40.64 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4132,7 +5195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 146.05 0)
+			(at 40.64 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4143,7 +5206,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 43.18 146.05 0)
+			(at 40.64 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4166,8 +5229,101 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 215.9 90.17 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f43a52e-01b3-4db5-a948-d437eab71d2e")
+		(property "Reference" "R6"
+			(at 218.6274 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "68k"
+			(at 218.6274 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+			(at 217.678 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 215.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 215.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "RES-07856"
+			(at 215.9 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8eec4a98-e447-40fc-9ec8-e4ea8b3ce661")
+		)
+		(pin "1"
+			(uuid "967ad88b-c451-4014-965b-a9ba5aaa345d")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:BZV55B12")
-		(at 49.53 135.89 0)
+		(at 46.99 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4178,7 +5334,7 @@
 		(fields_autoplaced yes)
 		(uuid "8400f069-2bc3-4529-b057-0c6cc4210cb3")
 		(property "Reference" "D5"
-			(at 49.53 129.54 0)
+			(at 46.99 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4188,7 +5344,7 @@
 			)
 		)
 		(property "Value" "BZV55B12"
-			(at 49.53 132.08 0)
+			(at 46.99 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4198,7 +5354,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_MiniMELF"
-			(at 49.53 140.335 0)
+			(at 46.99 84.455 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4209,7 +5365,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZV55_SER.pdf"
-			(at 49.53 135.89 0)
+			(at 46.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,7 +5376,7 @@
 			)
 		)
 		(property "Description" "12V, 500mW, 2%, Zener diode, MiniMELF"
-			(at 49.53 135.89 0)
+			(at 46.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,7 +5403,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 123.19 127 0)
+		(at 91.44 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4258,7 +5414,7 @@
 		(fields_autoplaced yes)
 		(uuid "84824485-a1f7-426d-a00a-0b072de52a6d")
 		(property "Reference" "C5"
-			(at 127 124.8409 0)
+			(at 95.25 27.0509 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4269,7 +5425,7 @@
 			)
 		)
 		(property "Value" "1000uF"
-			(at 127 127.3809 0)
+			(at 95.25 29.5909 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4280,7 +5436,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Capacitor:C_0603_1608Metric"
-			(at 124.1552 130.81 0)
+			(at 92.4052 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4291,7 +5447,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 127 0)
+			(at 91.44 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4302,7 +5458,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 123.19 127 0)
+			(at 91.44 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,7 +5485,7 @@
 	)
 	(symbol
 		(lib_id "Device:Solar_Cells")
-		(at 25.4 90.17 0)
+		(at 22.86 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4340,7 +5496,7 @@
 		(fields_autoplaced yes)
 		(uuid "84e35389-d804-48eb-8e4f-765c295f8244")
 		(property "Reference" "SC1"
-			(at 29.21 88.2649 0)
+			(at 26.67 32.3849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4351,7 +5507,7 @@
 			)
 		)
 		(property "Value" "Solar_Cells"
-			(at 29.21 90.8049 0)
+			(at 26.67 34.9249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4362,7 +5518,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 88.646 90)
+			(at 22.86 32.766 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4373,7 +5529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 88.646 90)
+			(at 22.86 32.766 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4384,7 +5540,7 @@
 			)
 		)
 		(property "Description" "Multiple solar cells"
-			(at 25.4 90.17 0)
+			(at 22.86 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4411,7 +5567,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 129.54 81.28 0)
+		(at 130.81 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4422,7 +5578,7 @@
 		(fields_autoplaced yes)
 		(uuid "870334f3-e1ae-4c29-b4a4-c2d7c0425205")
 		(property "Reference" "C4"
-			(at 133.35 80.0099 0)
+			(at 134.62 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4433,7 +5589,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 133.35 82.5499 0)
+			(at 134.62 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4444,7 +5600,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.5052 85.09 0)
+			(at 131.7752 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4455,7 +5611,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 81.28 0)
+			(at 130.81 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4466,7 +5622,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 129.54 81.28 0)
+			(at 130.81 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4492,8 +5648,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 182.88 81.28 0)
+		(lib_id "Device:Battery_Cell")
+		(at 227.33 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4502,9 +5658,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8fe0b92c-8263-450b-8dfc-d52211e14a06")
-		(property "Reference" "C2"
-			(at 186.69 80.0099 0)
+		(uuid "89b2dfca-b44f-4b17-a89d-00039e9952cb")
+		(property "Reference" "BT1"
+			(at 231.14 29.9084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4514,8 +5670,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 186.69 82.5499 0)
+		(property "Value" "3.2V LiFePo4 Battery"
+			(at 231.14 32.4484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4525,8 +5681,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 183.8452 85.09 0)
+		(property "Footprint" "PCM_fab:BatteryContact_Keystone_555"
+			(at 227.33 31.496 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4537,7 +5693,89 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 81.28 0)
+			(at 227.33 31.496 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 227.33 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "683dd19b-2fbc-4810-8d1e-30d9f42ef285")
+		)
+		(pin "2"
+			(uuid "67c7fd58-1d9c-4004-b484-97c2d3e5b79e")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8fe0b92c-8263-450b-8dfc-d52211e14a06")
+		(property "Reference" "C2"
+			(at 187.96 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 187.96 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.1152 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4548,7 +5786,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 182.88 81.28 0)
+			(at 184.15 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4574,8 +5812,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 83.82 140.97 90)
+		(lib_id "Device:R")
+		(at 81.28 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4586,7 +5824,7 @@
 		(fields_autoplaced yes)
 		(uuid "9289ac1b-dee5-4445-8433-89e67279d93a")
 		(property "Reference" "R8"
-			(at 86.36 139.6999 90)
+			(at 83.82 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4597,7 +5835,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 86.36 142.2399 90)
+			(at 83.82 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4608,7 +5846,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 88.392 140.97 0)
+			(at 83.058 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4619,7 +5857,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 92.71 142.24 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4630,7 +5868,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 140.97 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4641,7 +5879,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 90.678 140.97 0)
+			(at 81.28 78.232 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4668,7 +5906,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 100.33 149.86 0)
+		(at 97.79 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4679,7 +5917,7 @@
 		(fields_autoplaced yes)
 		(uuid "92b7cc8c-5616-4732-a01b-2bd51acece78")
 		(property "Reference" "#PWR08"
-			(at 100.33 156.21 0)
+			(at 97.79 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4690,7 +5928,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 154.94 0)
+			(at 97.79 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4700,7 +5938,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 149.86 0)
+			(at 97.79 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4711,7 +5949,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 149.86 0)
+			(at 97.79 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4722,7 +5960,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 149.86 0)
+			(at 97.79 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4745,86 +5983,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 204.47 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3f8cc9c-117f-4000-b7de-bd5cd2b810be")
-		(property "Reference" "#PWR03"
-			(at 204.47 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 204.47 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33212aa0-b793-42fa-b476-a9f5ff5dfb42")
-		)
-		(instances
-			(project "SolarPowebank"
-				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 204.47 88.9 270)
+		(lib_id "Device:R")
+		(at 215.9 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4835,7 +5995,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4d168aa-0935-49d2-8ed2-41d7b8e316e9")
 		(property "Reference" "R5"
-			(at 207.01 87.6299 90)
+			(at 218.44 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4845,8 +6005,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40.2k"
-			(at 207.01 90.1699 90)
+		(property "Value" "330k"
+			(at 218.44 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4857,7 +6017,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 199.898 88.9 0)
+			(at 214.122 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4868,7 +6028,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 195.58 87.63 0)
+			(at 215.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4879,7 +6039,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 193.04 88.9 0)
+			(at 215.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4890,7 +6050,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 197.612 88.9 0)
+			(at 215.9 81.788 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4917,7 +6077,7 @@
 	)
 	(symbol
 		(lib_id "Simulation_SPICE:PMOS")
-		(at 83.82 121.92 270)
+		(at 81.28 66.04 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4928,7 +6088,7 @@
 		(dnp no)
 		(uuid "ad767f8b-9549-49b0-9df1-48a061cf77e6")
 		(property "Reference" "Q1"
-			(at 83.82 113.03 90)
+			(at 81.28 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4938,7 +6098,7 @@
 			)
 		)
 		(property "Value" "PMOS"
-			(at 83.82 115.57 90)
+			(at 81.28 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4948,7 +6108,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-3"
-			(at 86.36 116.84 0)
+			(at 83.82 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4959,7 +6119,7 @@
 			)
 		)
 		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 71.12 121.92 0)
+			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4970,7 +6130,7 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, drain/source/gate"
-			(at 83.82 121.92 0)
+			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4981,7 +6141,7 @@
 			)
 		)
 		(property "Sim.Device" "PMOS"
-			(at 66.675 121.92 0)
+			(at 64.135 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4992,7 +6152,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 64.77 121.92 0)
+			(at 62.23 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5003,7 +6163,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 68.58 121.92 0)
+			(at 66.04 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,8 +6192,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 214.63 88.9 0)
+		(lib_id "Device:R_Potentiometer")
+		(at 215.9 82.55 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5042,31 +6202,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b291ab40-759f-4d0f-b190-c507b8402a9e")
-		(property "Reference" "C3"
-			(at 218.44 87.6299 0)
+		(uuid "ae47e885-2081-4505-8552-0f2855800779")
+		(property "Reference" "RV1"
+			(at 218.44 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "47uF"
-			(at 218.44 90.1699 0)
+		(property "Value" "50k"
+			(at 218.44 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 215.5952 92.71 0)
+		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
+			(at 215.9 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5077,7 +6237,92 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 88.9 0)
+			(at 215.9 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 215.9 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "c579f3d7-589d-4059-85d4-602473e8ffaa")
+		)
+		(pin "2"
+			(uuid "4128d741-699e-4da4-b42b-2fa073013f70")
+		)
+		(pin "1"
+			(uuid "d50a22e5-2755-47b2-a361-c0723a459e87")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 227.33 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b291ab40-759f-4d0f-b190-c507b8402a9e")
+		(property "Reference" "C3"
+			(at 231.14 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF"
+			(at 231.14 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.2952 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5088,7 +6333,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 214.63 88.9 0)
+			(at 227.33 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5115,7 +6360,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS14")
-		(at 25.4 81.28 270)
+		(at 22.86 25.4 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5126,7 +6371,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba505f85-376e-4791-b426-c7c03978523d")
 		(property "Reference" "D1"
-			(at 27.94 79.6924 90)
+			(at 25.4 23.8124 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5137,7 +6382,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 27.94 82.2324 90)
+			(at 25.4 26.3524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5148,7 +6393,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 20.955 81.28 0)
+			(at 18.415 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,7 +6404,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 25.4 81.28 0)
+			(at 22.86 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5170,7 +6415,7 @@
 			)
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
-			(at 25.4 81.28 0)
+			(at 22.86 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5196,8 +6441,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 179.07 77.47 180)
+		(lib_id "Device:R")
+		(at 180.34 63.5 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5208,7 +6453,7 @@
 		(fields_autoplaced yes)
 		(uuid "badbad96-6419-4bc3-b4d4-be96ea1578eb")
 		(property "Reference" "R3"
-			(at 179.07 71.12 0)
+			(at 180.34 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5218,7 +6463,7 @@
 			)
 		)
 		(property "Value" "10R"
-			(at 179.07 73.66 0)
+			(at 180.34 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5228,7 +6473,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 179.07 72.898 0)
+			(at 180.34 61.722 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5239,7 +6484,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 180.34 68.58 0)
+			(at 180.34 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5250,7 +6495,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 179.07 66.04 0)
+			(at 180.34 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5261,7 +6506,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 179.07 70.612 0)
+			(at 173.482 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +6533,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 165.1 97.79 0)
+		(at 166.37 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5299,7 +6544,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1d7cdaa-cd01-4efb-a24d-aab6e0444ead")
 		(property "Reference" "#PWR06"
-			(at 165.1 104.14 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +6555,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.1 102.87 0)
+			(at 166.37 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5320,7 +6565,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 97.79 0)
+			(at 166.37 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5331,7 +6576,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 97.79 0)
+			(at 166.37 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5342,7 +6587,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 97.79 0)
+			(at 166.37 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5365,8 +6610,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 179.07 92.71 180)
+		(lib_id "Device:R")
+		(at 180.34 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5376,7 +6621,7 @@
 		(dnp no)
 		(uuid "c42c18ec-bd1b-44ed-93fc-7c0538f54a86")
 		(property "Reference" "R4"
-			(at 179.07 87.122 0)
+			(at 180.594 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5386,7 +6631,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 179.07 89.662 0)
+			(at 180.594 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5396,7 +6641,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 179.07 88.138 0)
+			(at 180.34 80.518 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5407,7 +6652,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 180.34 83.82 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5418,7 +6663,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 179.07 81.28 0)
+			(at 180.34 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5429,7 +6674,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 179.07 85.852 0)
+			(at 187.198 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5456,7 +6701,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 123.19 130.81 0)
+		(at 91.44 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5467,7 +6712,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7b48a69-f820-4997-977a-f3c661f19ad0")
 		(property "Reference" "#PWR010"
-			(at 123.19 137.16 0)
+			(at 91.44 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5478,7 +6723,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 123.19 135.89 0)
+			(at 91.44 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5488,7 +6733,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 130.81 0)
+			(at 91.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5499,7 +6744,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 130.81 0)
+			(at 91.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5510,7 +6755,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 130.81 0)
+			(at 91.44 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5533,101 +6778,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 204.47 96.52 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c877525b-0477-437e-85d1-f53add36c3c9")
-		(property "Reference" "R6"
-			(at 207.01 95.2499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "13k"
-			(at 207.01 97.7899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 199.898 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 195.58 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 193.04 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "RES-07856"
-			(at 197.612 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fc01990e-e6a3-4dcb-a145-513ef7f018c9")
-		)
-		(pin "1"
-			(uuid "289b5b10-d00c-4cd2-90b4-4361211ed106")
-		)
-		(instances
-			(project "SolarPowebank"
-				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Solar_Cells")
-		(at 62.23 90.17 0)
+		(at 59.69 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5638,7 +6790,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd84771c-4895-48af-b6a6-930e83e5e333")
 		(property "Reference" "SC3"
-			(at 66.04 88.2649 0)
+			(at 63.5 32.3849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5649,7 +6801,7 @@
 			)
 		)
 		(property "Value" "Solar_Cells"
-			(at 66.04 90.8049 0)
+			(at 63.5 34.9249 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5660,7 +6812,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 88.646 90)
+			(at 59.69 32.766 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +6823,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 88.646 90)
+			(at 59.69 32.766 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +6834,7 @@
 			)
 		)
 		(property "Description" "Multiple solar cells"
-			(at 62.23 90.17 0)
+			(at 59.69 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5709,7 +6861,7 @@
 	)
 	(symbol
 		(lib_id "Simulation_SPICE:PMOS")
-		(at 43.18 121.92 90)
+		(at 40.64 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5719,7 +6871,7 @@
 		(dnp no)
 		(uuid "ce80f799-f442-4cb7-8328-e3013c9f3fa6")
 		(property "Reference" "Q3"
-			(at 43.18 113.03 90)
+			(at 40.64 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5729,7 +6881,7 @@
 			)
 		)
 		(property "Value" "PMOS"
-			(at 43.18 115.57 90)
+			(at 40.64 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5739,7 +6891,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-3"
-			(at 40.64 116.84 0)
+			(at 38.1 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5750,7 +6902,7 @@
 			)
 		)
 		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 55.88 121.92 0)
+			(at 53.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5761,7 +6913,7 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, drain/source/gate"
-			(at 43.18 121.92 0)
+			(at 40.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5772,7 +6924,7 @@
 			)
 		)
 		(property "Sim.Device" "PMOS"
-			(at 60.325 121.92 0)
+			(at 57.785 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,7 +6935,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 62.23 121.92 0)
+			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5794,7 +6946,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 58.42 121.92 0)
+			(at 55.88 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5824,7 +6976,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 196.85 85.09 90)
+		(at 198.12 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5835,7 +6987,7 @@
 		(fields_autoplaced yes)
 		(uuid "d2909aef-bb78-49ac-96a3-85061cfac036")
 		(property "Reference" "L1"
-			(at 196.85 80.01 90)
+			(at 198.12 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5845,7 +6997,7 @@
 			)
 		)
 		(property "Value" "4.7uH"
-			(at 196.85 82.55 90)
+			(at 198.12 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5855,7 +7007,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 85.09 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5866,7 +7018,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 85.09 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5877,7 +7029,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 196.85 85.09 0)
+			(at 198.12 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5903,8 +7055,86 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_4ms_Power-symbol:GND")
+		(at 227.33 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3d68ed9-125f-4c43-b648-ea32d2323a1a")
+		(property "Reference" "#PWR011"
+			(at 227.33 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f166e1c7-c00f-4d07-8d94-61e996653be8")
+		)
+		(instances
+			(project "SolarPowebank"
+				(path "/a196b6b7-0d7b-45ea-8160-968e94f44217"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:BZV55B12")
-		(at 77.47 137.16 0)
+		(at 74.93 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5915,7 +7145,7 @@
 		(fields_autoplaced yes)
 		(uuid "db8d6da7-0a07-4adb-87b9-c07e8ee6e9e5")
 		(property "Reference" "D4"
-			(at 77.47 130.81 0)
+			(at 74.93 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5925,7 +7155,7 @@
 			)
 		)
 		(property "Value" "BZV55B12"
-			(at 77.47 133.35 0)
+			(at 74.93 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5935,7 +7165,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_MiniMELF"
-			(at 77.47 141.605 0)
+			(at 74.93 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5946,7 +7176,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZV55_SER.pdf"
-			(at 77.47 137.16 0)
+			(at 74.93 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5957,7 +7187,7 @@
 			)
 		)
 		(property "Description" "12V, 500mW, 2%, Zener diode, MiniMELF"
-			(at 77.47 137.16 0)
+			(at 74.93 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5983,8 +7213,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 77.47 127 180)
+		(lib_id "Device:R")
+		(at 74.93 71.12 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5994,7 +7224,7 @@
 		(dnp no)
 		(uuid "e591e047-2e47-4e54-a2c8-98303edd4328")
 		(property "Reference" "R7"
-			(at 77.47 121.412 0)
+			(at 74.93 66.294 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6004,7 +7234,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 77.47 123.952 0)
+			(at 74.93 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6014,7 +7244,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 77.47 122.428 0)
+			(at 74.93 69.342 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6025,7 +7255,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 78.74 118.11 0)
+			(at 74.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6036,7 +7266,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 77.47 115.57 0)
+			(at 74.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6047,7 +7277,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 77.47 120.142 0)
+			(at 68.072 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +7304,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS14")
-		(at 62.23 81.28 270)
+		(at 59.69 25.4 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6085,7 +7315,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8f3ba4b-81f4-4015-afbe-e3eb31ceb515")
 		(property "Reference" "D3"
-			(at 64.77 79.6924 90)
+			(at 62.23 23.8124 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6096,7 +7326,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 64.77 82.2324 90)
+			(at 62.23 26.3524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6107,7 +7337,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 57.785 81.28 0)
+			(at 55.245 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6118,7 +7348,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 62.23 81.28 0)
+			(at 59.69 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6129,7 +7359,7 @@
 			)
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
-			(at 62.23 81.28 0)
+			(at 59.69 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6155,8 +7385,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SparkFun-Resistor:R")
-		(at 49.53 127 180)
+		(lib_id "Device:R")
+		(at 46.99 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6166,7 +7396,7 @@
 		(dnp no)
 		(uuid "f23656f7-f488-493d-8778-968e1ceb4ab1")
 		(property "Reference" "R10"
-			(at 49.53 121.412 0)
+			(at 46.99 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6176,7 +7406,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 49.53 123.952 0)
+			(at 46.99 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6186,7 +7416,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 49.53 122.428 0)
+			(at 46.99 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6197,7 +7427,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 50.8 118.11 0)
+			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6208,7 +7438,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 49.53 115.57 0)
+			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +7449,7 @@
 			)
 		)
 		(property "PROD_ID" "RES-07856"
-			(at 49.53 120.142 0)
+			(at 53.848 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6246,7 +7476,7 @@
 	)
 	(symbol
 		(lib_id "PCM_4ms_Power-symbol:GND")
-		(at 135.89 93.98 0)
+		(at 137.16 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6257,7 +7487,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd8cd86f-57ec-4c96-8d73-2be9b66ba77e")
 		(property "Reference" "#PWR01"
-			(at 135.89 100.33 0)
+			(at 137.16 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6268,7 +7498,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 99.06 0)
+			(at 137.16 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6278,7 +7508,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 93.98 0)
+			(at 137.16 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,7 +7519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 93.98 0)
+			(at 137.16 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6300,7 +7530,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 93.98 0)
+			(at 137.16 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
